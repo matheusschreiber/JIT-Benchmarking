@@ -1,0 +1,125 @@
+{
+  "runtime": "pypy-jit",
+  "benchmark": "110.dynamic-html",
+  "input_size": "test",
+  "iterations": 5000,
+  "benchmark_start_ns": 49212409181777,
+  "benchmark_end_ns": 49218594951458,
+  "benchmark_duration_ns": 6185769681,
+  "jit_statistics_available": true,
+  "jit_defaults": {
+    "loop_longevity": 1000,
+    "enable_opts": "all",
+    "vec_cost": 0,
+    "retrace_limit": 0,
+    "trace_eagerness": 200,
+    "max_unroll_loops": 0,
+    "decay": 40,
+    "vec_all": 0,
+    "inlining": 1,
+    "max_unroll_recursion": 7,
+    "pureop_historylength": 16,
+    "trace_limit": 6000,
+    "vec": 0,
+    "max_retrace_guards": 15,
+    "threshold": 1039,
+    "disable_unrolling": 200,
+    "function_threshold": 1619
+  },
+  "environment": {
+    "python": "3.11.13 (7.3.20+dfsg-4, Oct 29 2025, 17:24:08)\n[PyPy 7.3.20 with GCC 15.2.0]",
+    "pypy_version_info": "sys.pypy_version_info(major=7, minor=3, micro=20, releaselevel='final', serial=0)",
+    "PYPYLOG": null,
+    "hook_operations": false,
+    "snapshot_each_iteration": true
+  },
+  "compilation_summary": {
+    "total_compilations": 731,
+    "compilation_types": {
+      "bridge": 568,
+      "loop": 58,
+      "entry bridge": 105
+    },
+    "trace_aborts": 17,
+    "trace_too_long": 17,
+    "total_hook_overhead_ns": 21987051
+  },
+  "jit_snapshot_before": {
+    "timestamp_ns": 49212409173868,
+    "counters": {
+      "TRACING": 25,
+      "BACKEND": 25,
+      "OPS": 6154,
+      "HEAPCACHED_OPS": 3451,
+      "RECORDED_OPS": 1780,
+      "GUARDS": 572,
+      "OPT_OPS": 1838,
+      "OPT_GUARDS": 483,
+      "OPT_GUARDS_SHARED": 267,
+      "OPT_FORCINGS": 0,
+      "OPT_VECTORIZE_TRY": 0,
+      "OPT_VECTORIZED": 0,
+      "ABORT_TOO_LONG": 0,
+      "ABORT_BRIDGE": 0,
+      "ABORT_BAD_LOOP": 0,
+      "ABORT_ESCAPE": 0,
+      "ABORT_FORCE_QUASIIMMUT": 0,
+      "ABORT_SEGMENTED_TRACE": 0,
+      "FORCE_VIRTUALIZABLES": 0,
+      "NVIRTUALS": 147,
+      "NVHOLES": 20,
+      "NVREUSED": 52,
+      "TOTAL_COMPILED_LOOPS": 16,
+      "TOTAL_COMPILED_BRIDGES": 9,
+      "TOTAL_FREED_LOOPS": 0,
+      "TOTAL_FREED_BRIDGES": 0
+    },
+    "counter_times": {
+      "TRACING": 0.010710000991821289,
+      "BACKEND": 0.0055086612701416016
+    },
+    "loop_run_times": {}
+  },
+  "jit_snapshot_after": {
+    "timestamp_ns": 49218594970225,
+    "counters": {
+      "TRACING": 753,
+      "BACKEND": 734,
+      "OPS": 1488252,
+      "HEAPCACHED_OPS": 1314423,
+      "RECORDED_OPS": 487846,
+      "GUARDS": 85613,
+      "OPT_OPS": 165469,
+      "OPT_GUARDS": 31387,
+      "OPT_GUARDS_SHARED": 15547,
+      "OPT_FORCINGS": 0,
+      "OPT_VECTORIZE_TRY": 0,
+      "OPT_VECTORIZED": 0,
+      "ABORT_TOO_LONG": 19,
+      "ABORT_BRIDGE": 0,
+      "ABORT_BAD_LOOP": 0,
+      "ABORT_ESCAPE": 0,
+      "ABORT_FORCE_QUASIIMMUT": 0,
+      "ABORT_SEGMENTED_TRACE": 38,
+      "FORCE_VIRTUALIZABLES": 908,
+      "NVIRTUALS": 184519,
+      "NVHOLES": 71016,
+      "NVREUSED": 99711,
+      "TOTAL_COMPILED_LOOPS": 203,
+      "TOTAL_COMPILED_BRIDGES": 568,
+      "TOTAL_FREED_LOOPS": 19,
+      "TOTAL_FREED_BRIDGES": 108
+    },
+    "counter_times": {
+      "TRACING": 0.8761856555938721,
+      "BACKEND": 0.26524996757507324
+    },
+    "loop_run_times": {}
+  },
+  "measurement_notes": {
+    "compile_hook_overhead": "Time spent executing the Python compile callback; not JIT compilation duration.",
+    "compilation_time": "Aggregate tracing/backend time is in counter_times (per-iteration cumulative values are in timings.jsonl).",
+    "deoptimization": "Trace aborts and bridge compilations are not direct deoptimization counts.",
+    "optimization_details": "Inspect the PYPYLOG jit-log-opt output for optimized traces and jit-log-noopt for unoptimized traces."
+  }
+}

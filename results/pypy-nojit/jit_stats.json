@@ -1,0 +1,33 @@
+{
+  "runtime": "pypy-nojit",
+  "benchmark": "110.dynamic-html",
+  "input_size": "test",
+  "iterations": 5000,
+  "benchmark_start_ns": 49218769393011,
+  "benchmark_end_ns": 49226519225850,
+  "benchmark_duration_ns": 7749832839,
+  "jit_statistics_available": false,
+  "jit_defaults": {},
+  "environment": {
+    "python": "3.11.13 (7.3.20+dfsg-4, Oct 29 2025, 17:24:08)\n[PyPy 7.3.20 with GCC 15.2.0]",
+    "pypy_version_info": "sys.pypy_version_info(major=7, minor=3, micro=20, releaselevel='final', serial=0)",
+    "PYPYLOG": null,
+    "hook_operations": false,
+    "snapshot_each_iteration": true
+  },
+  "compilation_summary": {
+    "total_compilations": 0,
+    "compilation_types": {},
+    "trace_aborts": 0,
+    "trace_too_long": 0,
+    "total_hook_overhead_ns": 0
+  },
+  "jit_snapshot_before": null,
+  "jit_snapshot_after": null,
+  "measurement_notes": {
+    "compile_hook_overhead": "Time spent executing the Python compile callback; not JIT compilation duration.",
+    "compilation_time": "Aggregate tracing/backend time is in counter_times (per-iteration cumulative values are in timings.jsonl).",
+    "deoptimization": "Trace aborts and bridge compilations are not direct deoptimization counts.",
+    "optimization_details": "Inspect the PYPYLOG jit-log-opt output for optimized traces and jit-log-noopt for unoptimized traces."
+  }
+}

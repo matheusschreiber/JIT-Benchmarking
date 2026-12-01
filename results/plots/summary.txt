@@ -1,0 +1,11 @@
+Benchmark: 110.dynamic-html   input size: test   iterations: 5000
+First iteration: 5.82 ms   steady state (last 20%): 0.53 ms   -> first call is 10.9x slower
+Warm-up (rolling median within 10% of steady state, and staying there): iteration 4930
+JIT off median: 1.33 ms   steady-state speed-up: 2.48x
+Break-even: iteration 3307   cumulative time saved at the end: +1.11 s
+JIT tracing time: 865.5 ms   backend time: 259.7 ms   (20.4% of total run time; units assumed: s)
+JIT events (detailed pass): bridge: 537, entry bridge: 123, loop: 55, trace abort: 22, trace too long: 22
+Time spent in the Python compile hook during the timing pass: 21.99 ms (instrumentation overhead, already included in iteration times)
+Optimiser: median 34% of ops removed per trace; total ops 85529 -> 28940; guards 13642 -> 6852
+Compiled-code entries: loops 18188438, bridges 10702672, entry bridges 6230906
+jit-summary section from the log saved to jit_summary.json
